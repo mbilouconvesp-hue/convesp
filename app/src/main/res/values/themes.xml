@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema AppCompat/Material: necessário para o botão de Cast (MediaRouteButton) -->
+    <style name="Theme.TvMundo" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#4FC3F7</item>
+        <item name="android:windowBackground">#101418</item>
+    </style>
+
+    <color name="ic_bg">#0D47A1</color>
+</resources>
